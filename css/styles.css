@@ -362,3 +362,30 @@ tbody tr:hover td { background: var(--surface-alt); }
 .kpi-row { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 8px; }
 .kpi-item span { font-size: 11px; color: var(--text-muted); }
 .kpi-item strong { display: block; font-size: 15px; margin-top: 2px; }
+
+/* ── Layout: أكاديمي — شريط جامعة + قائمة يمين ── */
+.university-strip {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+  padding: 10px 24px;
+  background: linear-gradient(90deg, #1a3d32 0%, #2f5246 50%, #8b7355 100%);
+  color: #fff; font-size: 12.5px;
+}
+.strip-brand { display: flex; align-items: center; gap: 10px; }
+.strip-seal {
+  width: 28px; height: 28px; border: 1.5px solid rgba(255,255,255,.5);
+  border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px;
+}
+.strip-term { opacity: .85; font-size: 12px; }
+.shell-academic { min-height: calc(100vh - 48px); }
+.shell-academic .sidebar {
+  background: #faf8f4; border-left: 3px solid var(--accent);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.shell-academic .brand { padding: 24px 18px; border-bottom: 2px solid var(--border); background: #fff; }
+.shell-academic .brand-sys { font-size: 15px; font-weight: 700; color: var(--primary); }
+.shell-academic .brand-org { font-size: 11px; color: var(--text-muted); margin-top: 4px; }
+.shell-academic .nav-item { border-radius: 4px; font-size: 13px; }
+.shell-academic .nav-item.active { border-right: 3px solid var(--primary); border-radius: 4px 0 0 4px; }
+.shell-academic .card { border-radius: 4px; }
+.shell-academic .topbar { background: #fff; border-bottom: 2px solid var(--border-light); }
+.shell-academic .content { background: var(--bg); }

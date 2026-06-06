@@ -10,21 +10,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
-  <div id="app" class="shell">
+<body class="layout-academic">
+  <header class="university-strip">
+    <div class="strip-brand">
+      <span class="strip-seal">ف</span>
+      <span>جامعة الريادة للعلوم والتقنية — عمادة شؤون الطلاب</span>
+    </div>
+    <span class="strip-term">الفصل الثاني <span class="num">2026</span></span>
+  </header>
+  <div id="app" class="shell shell-academic">
     <aside class="sidebar">
       <header class="brand">
-        <div class="brand-seal" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">ف</text></svg>
-        </div>
         <div class="brand-text">
-          <span class="brand-org">جامعة الريادة للعلوم والتقنية</span>
           <span class="brand-sys">نظام التدريب التعاوني</span>
+          <span class="brand-org">بوابة الإشراف الأكاديمي</span>
         </div>
       </header>
       <nav id="nav" class="nav" aria-label="القائمة الرئيسية"></nav>
       <div class="sidebar-meta">
-        <div class="term-pill">الفصل الثاني <span class="num">2026</span></div>
         <label class="field-label" for="role-select">الدور الوظيفي</label>
         <select id="role-select" class="select">
           <option value="coordinator">منسق التدريب</option>
